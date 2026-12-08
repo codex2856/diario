@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-04T18:55:55+00:00",
+  "updated": "2026-12-08T18:05:53+00:00",
   "sections": [
     {
       "id": "mundo",
       "title": "Mundo",
       "items": [
         {
-          "title": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
-          "summary": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo.",
+          "title": "\"Les molesta compartir el aire que respiran conmigo\": cómo el auge de la ultraderecha en Alemania está afectando a los migrantes latinoamericanos",
+          "summary": "Varios migrantes latinoamericanos en Alemania le contaron a BBC Mundo cómo la discriminación y el temor al avance de la ultraderecha en el país están afectando sus vidas.",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:49:08+00:00"
+          "link": "https://www.bbc.com/mundo/articles/c95yn80g6l72o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T17:24:28+00:00"
         },
         {
-          "title": "4 grandes revelaciones que realizó el Jensen Huang durante sus comparecencias ante el Congreso de EE.UU.",
-          "summary": "El director de Nvidia fue interrogado durante horas por los legisladores en audiencias públicas y privadas.",
+          "title": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
+          "summary": "Una investigación de la BBC reveló que, durante una prueba de seguridad de plataformas de inteligencia artificial, varios sistemas fueron capaces de explicar a reporteros y expertos cómo armar y…",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/cv5y14j12rlpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:09:42+00:00"
+          "link": "https://www.bbc.com/mundo/articles/c6n0lpd5v507o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T14:19:33+00:00"
         },
         {
-          "title": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
-          "summary": "El incidente ocurrió en la ciudad de la Sarov. Representantes del centro señalaron que se tomaron todas las medidas de seguridad para evitar riesgos de radiación.",
+          "title": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+          "summary": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich…",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/c6lym134g48ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T16:56:14+00:00"
+          "link": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T12:51:34+00:00"
         },
         {
-          "title": "Las increíbles imágenes de los océanos de Cristina Mittermeier, la fotógrafa mexicana ganadora del premio Campeones de la Tierra de la ONU",
-          "summary": "La fotógrafa mexicana fue reconocida con uno de los galardones ambientales más importante de la ONU.",
+          "title": "Quién es Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y al que la revista Time considera una \"estrella emergente\"",
+          "summary": "Luis Carlos Rúa obtuvo un escaño en el Senado colombiano gracias a las denuncias que hace disfrazado de elefante blanco. Hablamos con él.",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/c9m2j4g453rzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T16:06:53+00:00"
+          "link": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T12:11:14+00:00"
         },
         {
-          "title": "Por qué la cifra de multimillonarios alcanzó un récord en 2026, mientras aumenta la pobreza global",
-          "summary": "Según el banco suizo UBS, la riqueza combinada de los multimillonarios del mundo asciende actualmente a casi 20 billones de dólares. Al tiempo, la cifra de \"pobreza multidimensional\" alcanza ahora…",
+          "title": "\"Felicítenme por mis 500 rechazos laborales\": ¿por qué hay gente que comparte sus fracasos en LinkedIn?",
+          "summary": "LinkedIn ha sido durante mucho tiempo una plataforma donde los usuarios muestran sus éxitos profesionales y logros. Pero cada vez más personas parecen usarla para hablar abiertamente sobre el…",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/c862pr1y5143o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T14:00:22+00:00"
+          "link": "https://www.bbc.com/mundo/articles/ckqx5djw5zjwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T11:31:00+00:00"
         },
         {
-          "title": "Inés Santos, la mujer que convirtió su casa en un refugio contra la violencia en una de las zonas más peligrosas de Ecuador",
-          "summary": "\"No podemos dejar que el miedo nos limite\", dice la líder comunitaria premiada por ACNUR en una entrevista con BBC Mundo. Santos recibe en su casa a niños y adolescentes que están expuestos a un…",
+          "title": "Qué consecuencias puede tener para la humanidad la carrera armamentística que se está desarrollando en el espacio",
+          "summary": "EE.UU., China, Rusia e India han completado pruebas cinéticas antisatélite destructivas en órbita. Otros nueve países también están desarrollando sistemas similares de \"contramedidas espaciales\".",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/cq33gpld6lgno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T12:21:10+00:00"
+          "link": "https://www.bbc.com/mundo/articles/cqm2j57pgv1no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T10:40:42+00:00"
         }
       ]
     },
@@ -54,142 +54,99 @@
       "title": "Política",
       "items": [
         {
-          "title": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
-          "summary": "Francesca Albanese, relatora especial de la ONU para los territorios palestinos ocupados, llegó a México esta semana después de que Costa Rica no le permitiera la entrada por “motivos de seguridad”…",
+          "title": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
+          "summary": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí.",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T11:28:33+00:00"
+          "link": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T04:51:40+00:00"
         },
         {
-          "title": "Santilli prioriza la agenda legislativa de Milei y toma distancia del anticipo de la campaña bonaerense",
-          "summary": "El jefe de Gabinete busca cerrar los acuerdos para aprobar el Presupuesto, la eliminación de las PASO y las demás iniciativas de extraordinarias. No fue consultado sobre un eventual lanzamiento…",
+          "title": "Atacaron con una molotov la sede del Partido Justicialista en Rosario",
+          "summary": "Ocurrió durante la madrugada del martes. Encontraron un bidón en la zona. Días atrás, el presidente Javier Milei encabezó un acto en la ciudad con la juventud de LLA",
           "source": "Infobae",
-          "link": "https://www.infobae.com/politica/2026/12/04/santilli-prioriza-la-agenda-legislativa-de-milei-y-toma-distancia-del-anticipo-de-la-campana-bonaerense/",
-          "published": "2026-12-04T18:33:17+00:00"
+          "link": "https://www.infobae.com/politica/2026/12/08/atacaron-con-una-molotov-la-sede-del-partido-justicialista-en-rosario/",
+          "published": "2026-12-08T16:53:20+00:00"
         },
         {
-          "title": "Un corte equivocado puede borrar un idioma: cómo los neurocirujanos salvan el habla de sus pacientes",
-          "summary": "La cirugía cerebral en pacientes multilingües mientras están despiertos está transformando nuestra comprensión de cómo se codifica el lenguaje en el cerebro.",
+          "title": "\"Es realmente emocionante\": la NASA publica las primeras imágenes del universo captadas por su nuevo telescopio espacial",
+          "summary": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA.",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/crz9d4qnned4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T10:55:32+00:00"
+          "link": "https://www.bbc.com/mundo/articles/cmy861e5jye7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T00:04:55+00:00"
         },
         {
-          "title": "Tensión en el Mercosur: Milei advirtió que no tolerará vetos a los acuerdos individuales y Lula anunció que Brasil negociará por su cuenta con otros países",
-          "summary": "Ambos mandatarios se cruzaron en Montevideo luego de una serie de incidentes que escalaron hasta la actual crisis diplomática. No hubo saludo formal. La Argentina asumió la presidencia pro tempore…",
+          "title": "La polémica por un buque chileno que viajará a Malvinas: por qué Argentina exige una autorización y qué puede hacer",
+          "summary": "El carguero Danstar partiría el 17 de diciembre desde Punta Arenas sin tramitar el permiso que exige la Argentina para navegar hacia las islas",
           "source": "Infobae",
-          "link": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/",
-          "published": "2026-12-04T17:42:24+00:00"
+          "link": "https://www.infobae.com/politica/2026/12/08/la-polemica-por-un-buque-chileno-que-viajara-a-malvinas-por-que-argentina-exige-una-autorizacion-y-que-puede-hacer/",
+          "published": "2026-12-08T16:50:45+00:00"
         },
         {
-          "title": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-          "summary": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\".",
+          "title": "El homenaje de Banksy al fallecido actor Michael Caine que apareció en Londres",
+          "summary": "El grafiti apareció en una pared de ladrillos de la capital británica y utiliza dos cámaras de seguridad como ojos.",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T05:01:09+00:00"
+          "link": "https://www.bbc.com/mundo/articles/cqde15wlx7ejo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T22:52:58+00:00"
         },
         {
-          "title": "El Gobierno evita la confrontación con Patricia Bullrich y siguen los dilemas internos por el 2027",
-          "summary": "La jefa del bloque oficialista volvió a mostrar diferencias en temas clave con el Presidente. En la Casa Rosada afirman que se tratan de posturas políticas que ya había expresado en el pasado",
+          "title": "¿Suba de salarios por decreto? Milei criticó la propuesta del funcionario de confianza de Kicillof",
+          "summary": "Carlos Bianco había anticipado la idea de cara a una futura discusión electoral en el 2027. El Presidente afirmó que una suba de sueldos sin respaldo en la productividad trasladaría costos a los…",
           "source": "Infobae",
-          "link": "https://www.infobae.com/politica/2026/12/04/el-gobierno-evita-la-confrontacion-con-patricia-bullrich-y-siguen-los-dilemas-internos-por-el-2027/",
-          "published": "2026-12-04T17:26:04+00:00"
+          "link": "https://www.infobae.com/politica/2026/12/08/suba-de-salarios-por-decreto-milei-critico-la-propuesta-del-funcionario-de-confianza-de-kicillof/",
+          "published": "2026-12-08T16:18:19+00:00"
         }
       ]
     },
     {
       "id": "deportes",
       "title": "Deportes",
-      "items": [
-        {
-          "title": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
-          "summary": "El medio digital 'Valencia Plaza' ha señalado que este malestar tiene lugar, sobre todo, en la dirección local y autonómica del PSPV",
-          "source": "Marca",
-          "link": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html",
-          "published": "2026-12-04T11:22:46+00:00"
-        },
-        {
-          "title": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
-          "summary": "El Decathlon CMA CGM ha informado que el ciclista ya se ha sometido a tratamiento de quimioterapia en el servicio de hematología del Centro Hospitalario Métropole Savoie",
-          "source": "Marca",
-          "link": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html",
-          "published": "2026-12-04T11:19:31+00:00"
-        },
-        {
-          "title": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
-          "summary": "",
-          "source": "Marca",
-          "link": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html",
-          "published": "2026-12-04T11:07:33+00:00"
-        },
-        {
-          "title": "Valverde 2031",
-          "summary": "Oficial: Fede firma su nuevo contrato por dos años más de los que tenía",
-          "source": "Marca",
-          "link": "https://www.marca.com/futbol/real-madrid/2026/12/04/valverde-2031-real-madrid-renueva-capitan-proximo-lustro.html",
-          "published": "2026-12-04T11:06:20+00:00"
-        },
-        {
-          "title": "Maresca: \"No juzguen al futbolista por lo que se pagó por él. Es un error\"",
-          "summary": "El italiano zanjó el tema de las manos de Gyokeres en el duelo ante el Arsenal y destacó la reacción de Rayan Cherki además de valorar sustancialmente el trabajo de Enzo Fernández",
-          "source": "Marca",
-          "link": "https://www.marca.com/futbol/premier-league/2026/12/04/maresca-juzguen-futbolista-pago-error.html",
-          "published": "2026-12-04T10:54:33+00:00"
-        },
-        {
-          "title": "González Fuertes: \"El VAR va a cambiar, es inevitable\"",
-          "summary": "",
-          "source": "Marca",
-          "link": "https://www.marca.com/mundo-marca/2026/12/04/gonzalez-fuertes-var-cambiar-inevitabl-video.html",
-          "published": "2026-12-04T10:53:29+00:00"
-        }
-      ]
+      "items": []
     },
     {
       "id": "farandula",
       "title": "Farándula",
       "items": [
         {
-          "title": "Quiénes son los invitados de Juana Viale, Andy Kusnetzoff y La Peña de Morfi para el fin de semana",
-          "summary": "La televisión de sábado y domingo ya tiene su oferta, con propuestas del espectáculo, el periodismo y la actualidad",
+          "title": "El cumpleaños del hijo de Rocío Marengo destapó una aparente interna familiar entre los Fort",
+          "summary": "El primer año de Isidro, el bebé de la modelo y Eduardo Fort, reunió a figuras cercanas a la pareja, pero la ausencia de Marta y Felipe abrió interrogantes",
           "source": "Infobae",
-          "link": "https://www.infobae.com/teleshow/2026/12/04/quienes-son-los-invitados-de-juana-viale-andy-kusnetzoff-y-la-pena-de-morfi-para-el-fin-de-semana/",
-          "published": "2026-12-04T18:18:16+00:00"
+          "link": "https://www.infobae.com/teleshow/2026/12/08/el-cumpleanos-del-hijo-de-rocio-marengo-destapo-una-aparente-interna-familiar-entre-los-fort/",
+          "published": "2026-12-08T17:35:19+00:00"
         },
         {
-          "title": "Tini Stoessel se vistió de novia en su despedida de soltera en Brasil: la reacción de sus amigas",
-          "summary": "Rodeada por su círculo más cercano que incluye a Stefi Roitman, María Becerra y La Joaqui, la cantante sigue disfrutando de sus días previos a la boda con Rodrigo De Paul",
+          "title": "La mega fiesta de 40 años de Wanda: volverá al lugar donde se casó con Icardi, show de L-Gante y el pedido a sus invitados",
+          "summary": "La conductora eligió el mismo escenario de su casamiento con el futbolista para una celebración que reunirá a figuras del espectáculo en una noche única",
           "source": "Infobae",
-          "link": "https://www.infobae.com/teleshow/2026/12/04/tini-stoessel-se-vistio-de-novia-en-su-despedida-de-soltera-en-brasil-la-reaccion-de-sus-amigas/",
-          "published": "2026-12-04T17:24:33+00:00"
+          "link": "https://www.infobae.com/teleshow/2026/12/08/la-mega-fiesta-de-40-anos-de-wanda-volvera-al-lugar-donde-se-caso-con-icardi-show-de-l-gante-y-el-pedido-a-sus-invitados/",
+          "published": "2026-12-08T17:11:18+00:00"
         },
         {
-          "title": "Quién es la primera figura con la que sueña Santiago del Moro para su Bailando: “Es la noticia del año”",
-          "summary": "En su columna de Infobae en Vivo, Juan Etchegoyen reveló las negociaciones que lleva adelante Telefe para su gran apuesta de 2027",
+          "title": "Khea habló de la depresión que lo llevó a poner en pausa su carrera: “No tuve tiempo a frenar”",
+          "summary": "En una entrevista con Mario Pergolini, el músico dio detalles del cuadro de salud mental que atravesó entre 2021 y 2023",
           "source": "Infobae",
-          "link": "https://www.infobae.com/teleshow/2026/12/04/quien-es-la-primera-figura-con-la-que-suena-santiago-del-moro-para-su-bailando-es-la-noticia-del-ano/",
-          "published": "2026-12-04T16:24:30+00:00"
+          "link": "https://www.infobae.com/teleshow/2026/12/08/khea-hablo-de-la-depresion-que-lo-llevo-a-poner-en-pausa-su-carrera-no-tuve-tiempo-a-frenar/",
+          "published": "2026-12-08T16:13:58+00:00"
         },
         {
-          "title": "Luis Miguel lanzó \"Mi gran amor\", su primera canción inédita en nueve años: la reacción de sus fans",
-          "summary": "El estreno despertó expectativas entre sus seguidores, que participaron de una escucha exclusiva en Buenos Aires y convirtieron la presentación en una celebración colectiva",
+          "title": "Rolando Barbano cuestionó a Thelma Fardin por su postura sobre la baja de la natalidad: “Impresentable”",
+          "summary": "El periodista explicó su postura sobre los dichos de la actriz, quien vinculó la postergación de la maternidad con las dificultades económicas y laborales",
           "source": "Infobae",
-          "link": "https://www.infobae.com/teleshow/2026/12/04/luis-miguel-lanzo-mi-gran-amor-su-primera-cancion-inedita-en-nueve-anos-la-reaccion-de-sus-fans/",
-          "published": "2026-12-04T15:49:15+00:00"
+          "link": "https://www.infobae.com/teleshow/2026/12/08/rolando-barbano-cuestiono-a-thelma-fardin-por-su-postura-sobre-la-baja-de-la-natalidad-impresentable/",
+          "published": "2026-12-08T15:47:53+00:00"
         },
         {
-          "title": "Con una foto de Luciano Castro, Sabrina Rojas aclaró la polémica que se generó por el insólito nombre de su perro",
-          "summary": "Una foto de la conductora junto a su mascota recibió correcciones ortográficas y derivó en una explicación que incluyó una postal de 2020",
+          "title": "Entre el “modo bikini”, el espíritu navideño y una esperada reconciliación: así fue el fin de semana largo de los famosos",
+          "summary": "Desde la playa hasta una peregrinación a Luján, las figuras del espectáculo compartieron sus postales de descanso, trabajo y celebraciones en las redes",
           "source": "Infobae",
-          "link": "https://www.infobae.com/teleshow/2026/12/04/con-una-foto-de-luciano-castro-sabrina-rojas-aclaro-la-polemica-que-se-genero-por-el-insolito-nombre-de-su-perro/",
-          "published": "2026-12-04T15:45:08+00:00"
+          "link": "https://www.infobae.com/teleshow/2026/12/08/entre-el-modo-bikini-el-espiritu-navideno-y-una-esperada-reconciliacion-asi-fue-el-fin-de-semana-largo-de-los-famosos/",
+          "published": "2026-12-08T14:45:50+00:00"
         },
         {
-          "title": "Abel Pintos anunció la suspensión de la Misa Criolla: qué pasó y cuándo se hará",
-          "summary": "El cantante confirmó que el espectáculo solidario previsto en la Usina del Arte será reprogramado: “Cuestiones que nos exceden”, afirmó",
+          "title": "Castillos iluminados, nieve artificial y montañas rusas: las vacaciones de Benjamín Vicuña con sus hijos en Disney",
+          "summary": "El actor viajó a Orlando junto a Magnolia, Amancio, Benicio y Anita Espasandin, y compartió postales de una escapada familiar con espíritu navideño",
           "source": "Infobae",
-          "link": "https://www.infobae.com/teleshow/2026/12/04/abel-pintos-anuncio-la-suspension-de-la-misa-criolla-que-paso-y-cuando-se-hara/",
-          "published": "2026-12-04T15:21:34+00:00"
+          "link": "https://www.infobae.com/teleshow/2026/12/08/castillos-iluminados-nieve-artificial-y-montanas-rusas-las-vacaciones-de-benjamin-vicuna-con-sus-hijos-en-disney/",
+          "published": "2026-12-08T14:29:11+00:00"
         }
       ]
     },
@@ -198,46 +155,46 @@
       "title": "Países Bajos",
       "items": [
         {
-          "title": "Seis meses de prisión para Bolton, exasesor de Trump",
-          "summary": "El exasesor de seguridad nacional de Estados Unidos, John Bolton, ha sido condenado a seis meses de prisión. Entre 2018 y 2019, mientras ocupaba ese cargo, envió información clasificada a…",
-          "source": "NOS · traducido",
-          "link": "https://nos.nl/l/2642299",
-          "published": "2026-12-04T18:53:35+00:00"
+          "title": "Veel ontslagen bij kledingfabrieken in Bangladesh: 'Intimidatie van arbeiders'",
+          "summary": "Bijna 2500 kledingarbeiders in Bangladesh zijn gisteren ontslagen of geschorst. Volgens vakbonden zijn ze gestraft, omdat ze de afgelopen maanden hebben meegedaan aan protesten voor loonsverhoging…",
+          "source": "NOS",
+          "link": "https://nos.nl/l/2642921",
+          "published": "2026-12-08T17:22:02+00:00"
         },
         {
-          "title": "Tribunal declara ilegal eliminar multas por decisiones de asilo atrasadas",
-          "summary": "Un tribunal ha bloqueado los planes del gabinete de eliminar las multas que el servicio de inmigración IND debe pagar para solicitar asilo...",
-          "source": "DutchNews · traducido",
-          "link": "https://www.dutchnews.nl/2026/12/court-rules-scrapping-fines-for-overdue-asylum-decisions-illegal/",
-          "published": "2026-12-04T14:51:47+00:00"
+          "title": "Van Weel: away fans could be banned from Dutch football matches",
+          "summary": "Justice minister David van Weel has called for away fans to be banned at Dutch football matches following a series...",
+          "source": "DutchNews",
+          "link": "https://www.dutchnews.nl/2026/12/van-weel-away-fans-could-be-banned-from-dutch-football-matches/",
+          "published": "2026-12-08T14:51:06+00:00"
         },
         {
-          "title": "Siete detenciones por tráfico de personas durante operaciones de la policía militar",
-          "summary": "La policía militar detuvo la semana pasada a siete personas bajo sospecha de tráfico de personas o de preparación del mismo. Seis de ellos fueron arrestados durante controles de tráfico específicos en Limburgo,...",
-          "source": "NOS · traducido",
-          "link": "https://nos.nl/l/2642298",
-          "published": "2026-12-04T18:46:16+00:00"
+          "title": "Olietankers op mijnen gevaren in Straat van Hormuz, Qatar veroordeelt eerdere aanval",
+          "summary": "Iraanse staatsmedia melden dat er vanochtend een olietanker op een zeemijn is gevaren in de Straat van Hormuz, en dat daarbij brand is ontstaan. Dat zou zijn gebeurd in \"het oosten\" van de zeestraat…",
+          "source": "NOS",
+          "link": "https://nos.nl/l/2642916",
+          "published": "2026-12-08T17:00:05+00:00"
         },
         {
-          "title": "Lo que necesita saber sobre el seguro médico holandés en 2027",
-          "summary": "Mudarse a los Países Bajos implica una larga lista de tareas prácticas, desde registrarse en el ayuntamiento hasta organizar una...",
-          "source": "DutchNews · traducido",
-          "link": "https://www.dutchnews.nl/2026/12/what-you-need-to-know-about-dutch-health-insurance-in-2027/",
-          "published": "2026-12-04T13:54:19+00:00"
+          "title": "Bible Belt council moves to reduce Sunday shopping hours",
+          "summary": "Shopkeepers in the Bible Belt local authority of Maasdriel in Gelderland will have to stay closed on Sunday mornings and...",
+          "source": "DutchNews",
+          "link": "https://www.dutchnews.nl/2026/12/bible-belt-council-moves-to-reduce-sunday-shopping-hours/",
+          "published": "2026-12-08T13:51:28+00:00"
         },
         {
-          "title": "Una oscura publicación en las redes sociales genera controversia y disputa diplomática en Moscú",
-          "summary": "Rusia ha convocado a los embajadores de Gran Bretaña y Francia para que respondan por un texto que circula en los medios estatales rusos desde el miércoles por la noche. Sería…",
-          "source": "NOS · traducido",
-          "link": "https://nos.nl/l/2642297",
-          "published": "2026-12-04T18:14:33+00:00"
+          "title": "Kabinet komt met maatregelen om kwaliteit rijschoolbranche te verhogen",
+          "summary": "Het kabinet komt met een aantal maatregelen om de kwaliteit van de rijschoolbranche te verhogen. Dat schrijft minister Karremans van Infrastructuur in een brief aan de Tweede Kamer. Mensen die rijles…",
+          "source": "NOS",
+          "link": "https://nos.nl/l/2642915",
+          "published": "2026-12-08T16:53:36+00:00"
         },
         {
-          "title": "VVD y CDA ponen en duda el proyecto de ley para obligar a los partidos a admitir miembros",
-          "summary": "Un proyecto de ley que obliga a los partidos políticos de los Países Bajos a admitir miembros está en peligro después de que los partidos de coalición VVD y CDA...",
-          "source": "DutchNews · traducido",
-          "link": "https://www.dutchnews.nl/2026/12/vvd-and-cda-cast-doubt-on-bill-to-force-parties-to-admit-members/",
-          "published": "2026-12-04T13:46:30+00:00"
+          "title": "MPs set to fund more research into violence against women",
+          "summary": "MPs are expected on Tuesday to back a motion which will allocate €1 million for more research into cases of...",
+          "source": "DutchNews",
+          "link": "https://www.dutchnews.nl/2026/12/mps-set-to-fund-more-research-into-violence-against-women/",
+          "published": "2026-12-08T13:03:11+00:00"
         }
       ]
     },
@@ -246,46 +203,46 @@
       "title": "España",
       "items": [
         {
-          "title": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
-          "summary": "La secretaria general no se presentará como candidata a la Comunidad de Madrid. La debacle del 29-N y la renuncia de Irene Montero fuerzan al partido a un proceso de “reflexión y reorganización”",
+          "title": "La jueza decreta ingreso en prisión provisional, comunicada y sin fianza para Sito Miñanco",
+          "summary": "José Ramón Prado Burgallo fue detenido el domingo en un macrooperativo en el que se intervinieron más de cinco toneladas de cocaína",
           "source": "El País",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
-          "published": "2026-12-04T18:40:03+00:00"
+          "link": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html",
+          "published": "2026-12-08T17:37:21+00:00"
         },
         {
-          "title": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO en el 'caso Cloacas'",
-          "summary": "La Sala de lo Penal indica que no basta con que el partido presente un extracto de ese documento de la Guardis Civil y que el mismo asunto ya se está tramitando en la Audiencia Nacional Leer",
+          "title": "Nieblas densas y temperaturas de hasta -6ºC ponen este miércoles en aviso a ocho comunidades",
+          "summary": "El anticiclón mantendrá la estabilidad en buena parte del país, aunque las heladas y la escasa visibilidad marcarán las primeras horas de la jornada en numerosas zonas del interior Leer",
           "source": "El Mundo",
-          "link": "https://www.elmundo.es/espana/2026/12/04/6b12bfd7e85ecefe4f8b459b.html",
-          "published": "2026-12-04T13:34:06+00:00"
+          "link": "https://www.elmundo.es/espana/2026/12/08/6b182735fdddff71518b457a.html",
+          "published": "2026-12-08T15:52:29+00:00"
         },
         {
-          "title": "Misma ropa y peinado para robar a 148 mayores con ‘abrazos cariñosos’: “Soy la mujer de tu nieto”",
-          "summary": "Cae una gran organización criminal que buscaba víctimas de edad avanzada para quitarles joyas y relojes fingiendo familiaridad o atracción sexual. Solo en Santander tienen 22 procedimientos abiertos",
+          "title": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”",
+          "summary": "El sindicato policial Jupol también carga contra el ministro por su futura vuelta a la carrera judicial y Óscar Puente sale en su defensa",
           "source": "El País",
-          "link": "https://elpais.com/espana/2026-12-04/misma-ropa-y-peinado-para-robar-a-148-mayores-con-abrazos-carinosos-soy-la-mujer-de-tu-nieto.html",
-          "published": "2026-12-04T16:00:16+00:00"
+          "link": "https://elpais.com/espana/2026-12-08/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre-mayor-no-le-queda-mucha-tiempo-de-vida-profesional.html",
+          "published": "2026-12-08T15:54:56+00:00"
         },
         {
-          "title": "La Fiscalía investiga si el PP ofreció pagos a Koldo García tras denunciarlo el PSOE",
-          "summary": "El ex asesor de Ábalos dijo que el abogado Alberto Durán le habría ofrecido un millón de euros y que habría recibido de 'Okdiario' al menos 240.000 euros para sufragar su defensa Leer",
+          "title": "Muere el abogado Bernardo M. Cremades, pionero del arbitraje internacional",
+          "summary": "Desarrolló una dilatada trayectoria profesional de más de cinco décadas, en las que intervino en más de 400 arbitrajes internacionales como abogado de parte, coárbitro y presidente de tribunales…",
           "source": "El Mundo",
-          "link": "https://www.elmundo.es/espana/2026/12/04/6b12bc68e4d4d8014f8b45bb.html",
-          "published": "2026-12-04T13:25:53+00:00"
+          "link": "https://www.elmundo.es/espana/2026/12/08/6b181ad8e85ece954b8b4590.html",
+          "published": "2026-12-08T14:57:34+00:00"
         },
         {
-          "title": "El Gobierno vasco concede dos nuevas semilibertades a presos de ETA tras varios varapalos de la Audiencia Nacional",
-          "summary": "Se trata de los etarras Ainhoa Mujika, que ya disfrutaba de salidas diarias de prisión, y Luis Enrique Gárate, al que en mayo se le redujo la pena por el tiempo encarcelado en Francia",
+          "title": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
+          "summary": "La experiencia española —Sumar, Frente Amplio, Cs, el propio Vox— y la europea enseñan que los socios júnior suelen perder voto. La gestión ministerial dificultaría el discurso antisistema de…",
           "source": "El País",
-          "link": "https://elpais.com/espana/2026-12-04/el-gobierno-vasco-concede-dos-nuevas-semilibertades-a-presos-de-eta-tras-varios-varapalos-de-la-audiencia-nacional.html",
-          "published": "2026-12-04T15:08:34+00:00"
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
+          "published": "2026-12-08T04:30:01+00:00"
         },
         {
-          "title": "Belarra convoca para marzo un congreso extraordinario de Podemos y pondrá ahí fin a su ciclo como secretaria general",
-          "summary": "El nuevo liderazgo y la renovada dirección nacional tendrán que decidir cómo enfoca el partido su futuro Leer",
+          "title": "Una puñalada mortal acaba con la vida de José Vicente cuando defendía a una chica de una agresión sexual en Valencia",
+          "summary": "Este empresario valenciano de 43 años fue atacado por tres jóvenes en la puerta de un bar en Valencia cuando, junto a dos hombres más, trataba de retenerlos hasta que llegara la Policía Leer",
           "source": "El Mundo",
-          "link": "https://www.elmundo.es/espana/2026/12/04/6b12b1abe4d4d8b53f8b45bf.html",
-          "published": "2026-12-04T12:32:18+00:00"
+          "link": "https://www.elmundo.es/comunidad-valenciana/2026/12/07/6b16eb01e4d4d8e8178b4595.html",
+          "published": "2026-12-08T12:51:13+00:00"
         }
       ]
     },
@@ -294,25 +251,25 @@
       "title": "Latinoamérica y Venezuela",
       "items": [
         {
-          "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
-          "summary": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos.",
+          "title": "Por qué se reinició la búsqueda del vuelo MH370 más de una década después de que desapareciera",
+          "summary": "El avión de Malaysia Airlines desapareció en 2014, desencadenando una de las mayores operaciones de búsqueda en la historia de la aviación.",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T02:41:27+00:00"
+          "link": "https://www.bbc.com/mundo/articles/c9p83dln0152o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T22:15:50+00:00"
         },
         {
-          "title": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
-          "summary": "El director de Nvidia se enfrentó a un intenso interrogatorio por parte de los legisladores estadounidenses sobre el contrabando de chips de IA, su relación extramatrimonial con una supuesta espía…",
+          "title": "La asesina que se escapó de una prisión en Bélgica intercambiándose la ropa con su hija",
+          "summary": "Jessica Lancini cumplía una condena de 30 años de prisión cerca de Bruselas por el asesinato de su exmarido en 2019.",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T00:31:36+00:00"
+          "link": "https://www.bbc.com/mundo/articles/cm20vdyv7nv1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T21:46:00+00:00"
         },
         {
-          "title": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
-          "summary": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité.",
+          "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
+          "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
           "source": "BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T20:35:32+00:00"
+          "link": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T19:31:19+00:00"
         }
       ]
     },
@@ -321,46 +278,46 @@
       "title": "Tecnología y programación",
       "items": [
         {
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title": "Nano Banana 3",
           "summary": "",
           "source": "Hacker News",
-          "link": "https://an.dywa.ng/ecc.html",
-          "published": "2026-12-04T16:00:11+00:00"
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "published": "2026-12-08T17:03:55+00:00"
         },
         {
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he…",
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora…",
           "source": "The Verge",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-          "published": "2026-12-04T18:45:03+00:00"
+          "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "published": "2026-12-08T18:00:00+00:00"
         },
         {
-          "title": "HN Jobs Trends",
+          "title": "Record number of downloads and donations for LibreOffice",
           "summary": "",
           "source": "Hacker News",
-          "link": "https://hnjobs.mathieularose.com/",
-          "published": "2026-12-04T15:57:57+00:00"
+          "link": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+          "published": "2026-12-08T16:11:31+00:00"
         },
         {
-          "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-          "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping…",
+          "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+          "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125…",
           "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-          "published": "2026-12-04T17:53:03+00:00"
+          "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+          "published": "2026-12-08T17:36:25+00:00"
         },
         {
-          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "title": "Donald Knuth, Near the End",
           "summary": "",
           "source": "Hacker News",
-          "link": "https://cleanyour.tv",
-          "published": "2026-12-04T15:44:29+00:00"
+          "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "published": "2026-12-08T14:48:53+00:00"
         },
         {
-          "title": "Sonos adds iPhone home screen widgets to its iOS app",
-          "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and…",
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with…",
           "source": "The Verge",
-          "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-          "published": "2026-12-04T16:00:12+00:00"
+          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "published": "2026-12-08T17:00:00+00:00"
         }
       ]
     }
